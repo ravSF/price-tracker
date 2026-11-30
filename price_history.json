@@ -762,54 +762,6 @@
   ],
   "mq42cvfnq65g": [
     {
-      "date": "2026-08-16",
-      "price": 109.95,
-      "results": [
-        {
-          "source": "ScraperAPI",
-          "retailer": "JustBats",
-          "price": 109.95,
-          "shipping": "Unknown",
-          "url": "https://www.justbats.com/product/rawlings-icon-the-chosen-one--10-usa-baseball-bat--rus6ione10/39260/#attr=276140"
-        },
-        {
-          "source": "SerpAPI",
-          "retailer": "Baseball Express",
-          "price": 199.99,
-          "shipping": "Unknown",
-          "url": ""
-        },
-        {
-          "source": "SerpAPI",
-          "retailer": "JustBats",
-          "price": 399.99,
-          "shipping": "Unknown",
-          "url": ""
-        },
-        {
-          "source": "SerpAPI",
-          "retailer": "Headbanger Sports",
-          "price": 399.99,
-          "shipping": "Unknown",
-          "url": ""
-        },
-        {
-          "source": "SerpAPI",
-          "retailer": "Rawlings",
-          "price": 299.99,
-          "shipping": "Unknown",
-          "url": ""
-        },
-        {
-          "source": "SerpAPI",
-          "retailer": "Better Baseball",
-          "price": 399.99,
-          "shipping": "Unknown",
-          "url": ""
-        }
-      ]
-    },
-    {
       "date": "2026-08-18",
       "price": 199.99,
       "results": [
@@ -4467,6 +4419,47 @@
           "source": "SerpAPI",
           "retailer": "Drop Zone Sports Gear",
           "price": 200.0,
+          "shipping": "Unknown",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "price": 44.99,
+      "results": [
+        {
+          "source": "SerpAPI",
+          "retailer": "Rawlings",
+          "price": 349.99,
+          "shipping": "Unknown",
+          "url": ""
+        },
+        {
+          "source": "SerpAPI",
+          "retailer": "Al's Sporting Goods",
+          "price": 179.99,
+          "shipping": "Unknown",
+          "url": ""
+        },
+        {
+          "source": "SerpAPI",
+          "retailer": "Baseline Sports",
+          "price": 280.17,
+          "shipping": "Unknown",
+          "url": ""
+        },
+        {
+          "source": "SerpAPI",
+          "retailer": "DICK'S Sporting Goods",
+          "price": 89.99,
+          "shipping": "Unknown",
+          "url": ""
+        },
+        {
+          "source": "SerpAPI",
+          "retailer": "Play It Again Sports",
+          "price": 44.99,
           "shipping": "Unknown",
           "url": ""
         }
