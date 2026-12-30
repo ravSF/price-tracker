@@ -762,47 +762,6 @@
   ],
   "mq42cvfnq65g": [
     {
-      "date": "2026-09-27",
-      "price": 180.0,
-      "results": [
-        {
-          "source": "SerpAPI",
-          "retailer": "Unknown",
-          "price": 290.0,
-          "shipping": "Unknown",
-          "url": ""
-        },
-        {
-          "source": "SerpAPI",
-          "retailer": "Worlds Hottest bats",
-          "price": 365.0,
-          "shipping": "Unknown",
-          "url": ""
-        },
-        {
-          "source": "SerpAPI",
-          "retailer": "Between The Lines",
-          "price": 349.99,
-          "shipping": "Unknown",
-          "url": ""
-        },
-        {
-          "source": "SerpAPI",
-          "retailer": "SidelineSwap",
-          "price": 180.0,
-          "shipping": "Unknown",
-          "url": ""
-        },
-        {
-          "source": "SerpAPI",
-          "retailer": "Scheels",
-          "price": 349.99,
-          "shipping": "Unknown",
-          "url": ""
-        }
-      ]
-    },
-    {
       "date": "2026-09-28",
       "price": 199.99,
       "results": [
@@ -4432,6 +4391,47 @@
           "source": "SerpAPI",
           "retailer": "eBay - savvywholesales",
           "price": 306.84,
+          "shipping": "Unknown",
+          "url": ""
+        },
+        {
+          "source": "SerpAPI",
+          "retailer": "Whatnot",
+          "price": 189.0,
+          "shipping": "Unknown",
+          "url": ""
+        },
+        {
+          "source": "SerpAPI",
+          "retailer": "SidelineSwap",
+          "price": 170.0,
+          "shipping": "Unknown",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "price": 170.0,
+      "results": [
+        {
+          "source": "SerpAPI",
+          "retailer": "JustBats",
+          "price": 199.99,
+          "shipping": "Unknown",
+          "url": ""
+        },
+        {
+          "source": "SerpAPI",
+          "retailer": "eBay - savvywholesales",
+          "price": 306.84,
+          "shipping": "Unknown",
+          "url": ""
+        },
+        {
+          "source": "SerpAPI",
+          "retailer": "Smash It Sports",
+          "price": 179.99,
           "shipping": "Unknown",
           "url": ""
         },
